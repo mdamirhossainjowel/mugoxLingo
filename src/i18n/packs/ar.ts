@@ -37,6 +37,8 @@ export const ar: LocalePack = {
     continueCourse: "متابعة الدورة", loginRequired: "سجّل الدخول لعرض حسابك.", orGuest: "مواصلة التعلّم كضيف",
   },
   learn: {
+    scTitle: "فحص الصوت", scIntro: "ارفع مستوى الصوت وأوقف الوضع الصامت. ثم شغّل الأصوات الثلاثة أدناه وأخبرنا بما تسمعه.", scPlayTone: "1. تشغيل صوت اختبار", scPlayDevice: "2. تشغيل كلمة بصوت هاتفك", scPlayClip: "3. تشغيل كلمة مسجّلة", scHeard: "سمعته", scNotHeard: "لم أسمعه", scModeTitle: "أي صوت تستخدمه الدروس؟", scModeAuto: "تلقائي (موصى به)", scModeClips: "مقاطع مسجّلة", scModeDevice: "صوت هاتفي", scSaved: "تم الحفظ على هذا الجهاز.", scResultClips: "ستستخدم الدروس الآن مقاطع مسجّلة لأن صوت الهاتف لم يُسمع.", scResultAuto: "رائع! ستستخدم الدروس صوت هاتفك، ومقاطع مسجّلة عند الحاجة.", scResultNone: "لم يصدر أي صوت. تحقق من مستوى الصوت والوضع الصامت والبلوتوث ثم حاول مرة أخرى.",
+    charts: "جداول الكتابة", chartsBody: "المس حرفًا لتسمعه", chartsHint: "المس حرفًا لتسمعه. تُظهر الصفوف والأعمدة كيف تترابط الأصوات.", dialogues: "الحوارات", dialoguesBody: "محادثات قصيرة للقراءة والاستماع", showTranslation: "إظهار الإنجليزية", hideTranslation: "إخفاء الإنجليزية", quickCheck: "تحقق سريع",
     practiceTitle: "التدريب والفعاليات", flashcards: "بطاقات تعليمية", flashcardsBody: "كلمات مفتوحة", speed: "جولة السرعة", speedBody: "45 ثانية. كم كلمة تستطيع مطابقتها؟", exams: "اختبارات الوحدات",
     examLocked: "أكمل جميع دروس هذه الوحدة لفتحه", examBest: "الأفضل", examTake: "ابدأ الاختبار", examRetake: "أعد الاختبار", forFun: "للمتعة فقط، بدون XP.", boostTitle: "مكافأة نهاية الأسبوع مفعّلة!",
     boostBody: "تمنح الدروس 1.5 ضعف XP يومي السبت والأحد.", questsTitle: "مهام اليوم", questsNote: "المهام للمتعة فقط ولا تغيّر نقاط XP لديك.",

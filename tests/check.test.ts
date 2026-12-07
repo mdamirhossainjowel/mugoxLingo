@@ -45,17 +45,17 @@ describe("vocabulary and units", () => {
   });
   it("has the expanded Spanish curriculum", () => {
     const es = courses.find((c) => c.id === "en-es")!;
-    expect(allLessons(es).length).toBe(12);
-    expect(es.units.map((u) => u.id)).toEqual(["es-u1", "es-u2", "es-u3", "es-u4", "es-u5", "es-u6", "es-u7"]);
+    expect(allLessons(es).length).toBe(15);
+    expect(es.units.map((u) => u.id)).toEqual(["es-u1", "es-u2", "es-u3", "es-u4", "es-u5", "es-u6", "es-u7", "es-ug"]);
   });
 });
 
 describe("Chinese course", () => {
   const zh = courses.find((c) => c.id === "en-zh")!;
   const json = JSON.stringify(zh);
-  it("has speech language and 7 lessons with at least 6 scored exercises each", () => {
+  it("has speech language and 13 lessons with at least 6 scored exercises each", () => {
     expect(zh.ttsLang).toBe("zh-CN");
-    expect(allLessons(zh)).toHaveLength(11);
+    expect(allLessons(zh)).toHaveLength(13);
     for (const l of allLessons(zh)) expect(scoredExercises(l).length).toBeGreaterThanOrEqual(6);
   });
   it("every {汉字|pinyin} token has one pinyin syllable per character", () => {

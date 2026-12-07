@@ -16,6 +16,7 @@ import LocaleSwitcher from "@/components/LocaleSwitcher";
 import AdSlot from "@/features/ads/AdSlot";
 import { CookieSettingsButton } from "@/features/analytics/ConsentBanner";
 import { siteStrings } from "@/i18n/siteUi";
+import { learnStrings } from "@/i18n/learnUi";
 import { getCourse } from "@/content/courses";
 import { courseTitle } from "@/content/titles";
 
@@ -67,6 +68,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <nav aria-label="Footer" className="mb-3 flex flex-wrap justify-center gap-5 text-base font-bold">
           <Link href={`/${locale}/about`} className="underline">{s.footer.about}</Link>
           <Link href="/en/guides" lang="en" className="underline">{s.guidesLink}</Link>
+          <Link href={`/${locale}/sound`} className="underline">{learnStrings[locale].scTitle}</Link>
           <Link href={`/${locale}/privacy`} className="underline">{s.footer.privacy}</Link>
           <Link href={`/${locale}/terms`} className="underline">{s.footer.terms}</Link>
           <Link href={`/${locale}/contact`} className="underline">{s.footer.contact}</Link>

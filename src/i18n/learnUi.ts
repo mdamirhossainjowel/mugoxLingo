@@ -1,6 +1,8 @@
 import { buildStrings } from "./merge";
 
 const en = {
+  charts: "Writing charts", chartsBody: "Tap a character to hear it", chartsHint: "Tap a character to hear it. Rows and columns show how the sounds fit together.", dialogues: "Dialogues", dialoguesBody: "Short conversations to read and hear", showTranslation: "Show English", hideTranslation: "Hide English", quickCheck: "Quick check",
+  scTitle: "Sound check", scIntro: "Turn the volume up and switch off silent mode. Then play the three sounds below and tell us what you hear.", scPlayTone: "1. Play a test sound", scPlayDevice: "2. Play a word with your phone's voice", scPlayClip: "3. Play a recorded word", scHeard: "I heard it", scNotHeard: "I did not hear it", scModeTitle: "Which sound should lessons use?", scModeAuto: "Automatic (recommended)", scModeClips: "Recorded clips", scModeDevice: "My phone's voice", scSaved: "Saved on this device.", scResultClips: "Lessons will now use recorded clips, because your phone's voice stayed silent.", scResultAuto: "Great! Lessons will use your phone's voice, and recorded clips when needed.", scResultNone: "No sound came out. Check the volume, silent mode and Bluetooth, then try again.",
   practiceTitle: "Practice and events", flashcards: "Flashcards", flashcardsBody: "words unlocked", speed: "Speed Round", speedBody: "45 seconds. How many words can you match?",
   exams: "Unit exams", examLocked: "Finish every lesson in this unit to unlock", examBest: "Best", examTake: "Take exam", examRetake: "Retake", forFun: "Just for fun, no XP.",
   boostTitle: "Weekend boost is on!", boostBody: "Lessons earn 1.5x XP on Saturdays and Sundays.",
@@ -20,6 +22,8 @@ const en = {
 };
 export type LearnUi = typeof en;
 const bn: LearnUi = {
+  charts: "লিপির চার্ট", chartsBody: "অক্ষরে ট্যাপ করলেই শুনতে পাবে", chartsHint: "অক্ষরে ট্যাপ করে শোনো। সারি ও কলাম দেখায় ধ্বনিগুলো কীভাবে মেলে।", dialogues: "সংলাপ", dialoguesBody: "পড়ার ও শোনার জন্য ছোট কথোপকথন", showTranslation: "ইংরেজি দেখাও", hideTranslation: "ইংরেজি লুকাও", quickCheck: "দ্রুত যাচাই",
+  scTitle: "সাউন্ড চেক", scIntro: "ভলিউম বাড়াও আর সাইলেন্ট মোড বন্ধ করো। তারপর নিচের তিনটি শব্দ বাজাও এবং কী শুনলে জানাও।", scPlayTone: "১. একটি পরীক্ষার শব্দ বাজাও", scPlayDevice: "২. ফোনের নিজের ভয়েসে একটি শব্দ বাজাও", scPlayClip: "৩. রেকর্ড করা একটি শব্দ বাজাও", scHeard: "শুনতে পেয়েছি", scNotHeard: "শুনতে পাইনি", scModeTitle: "পাঠে কোন শব্দ ব্যবহার হবে?", scModeAuto: "স্বয়ংক্রিয় (প্রস্তাবিত)", scModeClips: "রেকর্ড করা ক্লিপ", scModeDevice: "ফোনের নিজের ভয়েস", scSaved: "এই ডিভাইসে সংরক্ষিত হয়েছে।", scResultClips: "এখন থেকে পাঠে রেকর্ড করা ক্লিপ ব্যবহার হবে, কারণ ফোনের ভয়েসে শব্দ আসেনি।", scResultAuto: "দারুণ! পাঠে ফোনের ভয়েস ব্যবহার হবে, দরকারে রেকর্ড করা ক্লিপ চলবে।", scResultNone: "কোনো শব্দ আসেনি। ভলিউম, সাইলেন্ট মোড ও ব্লুটুথ দেখে আবার চেষ্টা করো।",
   practiceTitle: "অনুশীলন ও ইভেন্ট", flashcards: "ফ্ল্যাশকার্ড", flashcardsBody: "টি শব্দ আনলক", speed: "স্পিড রাউন্ড", speedBody: "৪৫ সেকেন্ড। কয়টা শব্দ মেলাতে পারো?",
   exams: "ইউনিট পরীক্ষা", examLocked: "আনলক করতে এই ইউনিটের সব পাঠ শেষ করো", examBest: "সেরা", examTake: "পরীক্ষা দাও", examRetake: "আবার দাও", forFun: "শুধু মজার জন্য, XP নেই।",
   boostTitle: "উইকেন্ড বুস্ট চালু!", boostBody: "শনি ও রবিবারে পাঠ থেকে ১.৫ গুণ XP মেলে।",

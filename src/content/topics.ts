@@ -10,6 +10,8 @@ const EXPLICIT: Record<string, TopicKey> = {
   "ko-hangul-1": "hangul_vowels", "ko-hangul-2": "hangul_consonants", "ko-greetings-1": "greetings", "ko-numbers-1": "numbers_1_5", "ko-food-1": "food",
   "ko-intro-1": "intro", "ko-family-1": "family", "ko-colors-1": "colors",
   "bn-first-1": "first_words", "bn-people-1": "people", "bn-greetings-1": "greetings", "bn-numbers-1": "numbers_1_5", "bn-colors-1": "colors", "bn-food-1": "food",
+  "es-grammar-1": "grammar_articles", "es-grammar-2": "grammar_ser", "es-shopping-1": "shopping", "zh-grammar-1": "grammar_ma", "zh-grammar-2": "grammar_negation",
+  "ja-grammar-1": "grammar_desu", "ko-grammar-1": "grammar_ko",
   "en-greetings-1": "greetings", "en-numbers-1": "numbers_1_5", "en-colors-1": "colors", "en-family-1": "family", "en-food-1": "food", "en-animals-1": "animals", "en-days-1": "days",
 };
 const ENGLISH_FOR = /^[a-z]{2}en-(greetings|colors|family|food|animals|days)-1$/;

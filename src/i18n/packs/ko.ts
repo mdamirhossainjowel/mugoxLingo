@@ -37,6 +37,8 @@ export const ko: LocalePack = {
     continueCourse: "코스 계속하기", loginRequired: "계정을 보려면 로그인하세요.", orGuest: "게스트로 계속 학습하기",
   },
   learn: {
+    scTitle: "소리 확인", scIntro: "볼륨을 높이고 무음 모드를 끄세요. 그런 다음 아래 세 가지 소리를 재생하고 들린 것을 알려 주세요.", scPlayTone: "1. 테스트 소리 재생", scPlayDevice: "2. 휴대폰 음성으로 단어 재생", scPlayClip: "3. 녹음된 단어 재생", scHeard: "들렸어요", scNotHeard: "안 들렸어요", scModeTitle: "레슨에서 어떤 소리를 사용할까요?", scModeAuto: "자동(권장)", scModeClips: "녹음된 클립", scModeDevice: "내 휴대폰 음성", scSaved: "이 기기에 저장했어요.", scResultClips: "휴대폰 음성이 나오지 않아서 이제부터 레슨에서 녹음된 클립을 사용할게요.", scResultAuto: "좋아요! 레슨에서 휴대폰 음성을 사용하고, 필요하면 녹음된 클립을 사용해요.", scResultNone: "소리가 나지 않았어요. 볼륨, 무음 모드, 블루투스를 확인한 뒤 다시 시도해 주세요.",
+    charts: "문자표", chartsBody: "글자를 누르면 소리를 들을 수 있어요", chartsHint: "글자를 눌러 소리를 들어 보세요. 행과 열로 소리가 어떻게 이어지는지 볼 수 있어요.", dialogues: "대화", dialoguesBody: "읽고 들을 수 있는 짧은 대화", showTranslation: "영어 보기", hideTranslation: "영어 숨기기", quickCheck: "빠른 확인",
     practiceTitle: "연습과 이벤트", flashcards: "단어 카드", flashcardsBody: "단어 잠금 해제됨", speed: "스피드 라운드", speedBody: "45초. 단어를 몇 개나 맞출 수 있을까요?", exams: "단원 시험",
     examLocked: "이 단원의 레슨을 모두 끝내면 열려요", examBest: "최고", examTake: "시험 보기", examRetake: "다시 보기", forFun: "재미로 하는 거예요. XP는 없어요.",
     boostTitle: "주말 부스트 진행 중!", boostBody: "토요일과 일요일에는 레슨에서 XP를 1.5배 받아요.", questsTitle: "일일 퀘스트", questsNote: "퀘스트는 재미를 위한 것이며 XP에는 영향을 주지 않아요.",

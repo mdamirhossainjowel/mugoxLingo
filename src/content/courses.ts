@@ -6,6 +6,7 @@ import { koCourse } from "./ko";
 import { bnEnCourse } from "./en-for-bn";
 import { bnCourse } from "./bn";
 import { englishForCourses } from "./english-for";
+import { grammarUnits } from "./grammar";
 import { bnEnMoreUnits, esMoreUnits, jaMoreLessons, koMoreUnits, zhMoreUnits } from "./more";
 
 const enEs: Course = {
@@ -55,7 +56,7 @@ const extend = (c: Course, addLessons: Record<string, Lesson[]> = {}, addUnits: 
 });
 
 export const courses: Course[] = [
-  extend(enEs, {}, esMoreUnits), extend(zhCourse, {}, zhMoreUnits), extend(jaCourse, jaMoreLessons), extend(koCourse, {}, koMoreUnits),
+  extend(enEs, {}, [...esMoreUnits, ...grammarUnits["en-es"]]), extend(zhCourse, {}, [...zhMoreUnits, ...grammarUnits["en-zh"]]), extend(jaCourse, jaMoreLessons, grammarUnits["en-ja"]), extend(koCourse, {}, [...koMoreUnits, ...grammarUnits["en-ko"]]),
   extend(bnEnCourse, {}, bnEnMoreUnits), bnCourse, ...englishForCourses,
 ];
 export const getCourse = (id: string) => courses.find((c) => c.id === id);

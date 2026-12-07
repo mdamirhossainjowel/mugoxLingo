@@ -10,6 +10,10 @@ const upperFirst = (s: string, locale: Locale) => (s ? s.charAt(0).toLocaleUpper
 export function languageName(code: string, locale: Locale): string {
   try { return new Intl.DisplayNames([tag(locale)], { type: "language" }).of(code) ?? code; } catch { return code; }
 }
+/** Name of a writing system (Hiragana, Katakana...) in the visitor's language. */
+export function scriptName(code: "Hira" | "Kana" | "Hang", locale: Locale): string {
+  try { return new Intl.DisplayNames([tag(locale)], { type: "script" }).of(code) ?? code; } catch { return code; }
+}
 export function courseTitle(course: Course, locale: Locale): string {
   const s = catalogs[locale].courseTitle.replace("{target}", languageName(course.to, locale)).replace("{source}", languageName(course.from, locale));
   return upperFirst(s, locale);

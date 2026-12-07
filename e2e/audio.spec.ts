@@ -3,6 +3,7 @@ import { expect, test, type Page } from "@playwright/test";
 /** Replaces the browser's speech engine with a fake, so we can check what the page asks it to do. */
 async function fakeSpeech(page: Page, mode: "plays" | "silent" | "missing") {
   await page.addInitScript((m) => {
+    try { localStorage.setItem("mugoxlingo:audio-mode", "device"); } catch { /* storage blocked */ } // these tests are about the device voice; recorded clips are tested in clips.spec.ts
     const w = window as unknown as Record<string, unknown>;
     w.__spoken = [];
     // speechSynthesis is a read-only property of window, so it has to be redefined, not assigned.
@@ -54,6 +55,7 @@ test("a browser with no speech support shows disabled audio buttons instead of f
 test("a phone whose speak() throws does not crash the page and shows the help message", async ({ page }) => {
   const errors: string[] = []; page.on("pageerror", (e) => errors.push(e.message));
   await page.addInitScript(() => {
+    try { localStorage.setItem("mugoxlingo:audio-mode", "device"); } catch { /* storage blocked */ }
     Object.defineProperty(window, "speechSynthesis", { configurable: true, value: { speaking: false, pending: false, getVoices: () => [], addEventListener() {}, removeEventListener() {}, cancel() {}, resume() {}, speak() { throw new Error("NotAllowedError"); } } });
   });
   await page.goto("/en/learn/en-zh");

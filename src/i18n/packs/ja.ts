@@ -37,6 +37,8 @@ export const ja: LocalePack = {
     continueCourse: "コースを続ける", loginRequired: "アカウントを見るにはログインしてください。", orGuest: "ゲストとして学習を続ける",
   },
   learn: {
+    scTitle: "サウンドチェック", scIntro: "音量を上げて、サイレントモードをオフにしてください。次の3つの音を再生して、聞こえたかどうか教えてください。", scPlayTone: "1. テスト音を再生", scPlayDevice: "2. 端末の音声で単語を再生", scPlayClip: "3. 録音された単語を再生", scHeard: "聞こえた", scNotHeard: "聞こえなかった", scModeTitle: "レッスンではどの音声を使いますか？", scModeAuto: "自動（おすすめ）", scModeClips: "録音クリップ", scModeDevice: "端末の音声", scSaved: "この端末に保存しました。", scResultClips: "端末の音声が出なかったため、今後のレッスンでは録音クリップを使います。", scResultAuto: "よかったです！レッスンでは端末の音声を使い、必要なときは録音クリップを使います。", scResultNone: "音が出ませんでした。音量、サイレントモード、Bluetoothを確認して、もう一度お試しください。",
+    charts: "文字表", chartsBody: "文字をタップすると音が聞けます", chartsHint: "文字をタップして音を聞きましょう。行と列で、音の組み合わせがわかります。", dialogues: "会話", dialoguesBody: "読んで聞ける短い会話", showTranslation: "英語を表示", hideTranslation: "英語を隠す", quickCheck: "ミニチェック",
     practiceTitle: "練習とイベント", flashcards: "単語カード", flashcardsBody: "語がアンロック済み", speed: "スピードラウンド", speedBody: "45秒。いくつ単語をマッチできるかな？", exams: "ユニットテスト",
     examLocked: "このユニットのレッスンをすべて終えるとアンロックされます", examBest: "ベスト", examTake: "テストを受ける", examRetake: "再挑戦", forFun: "楽しむためのもの。XPはありません。",
     boostTitle: "週末ブースト実施中！", boostBody: "土曜日と日曜日はレッスンで1.5倍のXPがもらえます。", questsTitle: "デイリークエスト", questsNote: "クエストは楽しむためのもので、XPには影響しません。",

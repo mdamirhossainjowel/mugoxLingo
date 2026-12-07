@@ -35,6 +35,8 @@ export const zh: LocalePack = {
     resetConfirm: "是的，重置", cancel: "取消", resetDone: "课程进度已重置。", continueCourse: "继续课程", loginRequired: "请登录以查看你的账号。", orGuest: "以访客身份继续学习",
   },
   learn: {
+    scTitle: "声音检测", scIntro: "请调高音量并关闭静音模式，然后播放下面三个声音，告诉我们你听到了什么。", scPlayTone: "1. 播放测试音", scPlayDevice: "2. 用手机自带语音播放一个词", scPlayClip: "3. 播放一个录制的词", scHeard: "我听到了", scNotHeard: "我没听到", scModeTitle: "课程应使用哪种声音？", scModeAuto: "自动（推荐）", scModeClips: "录制的音频", scModeDevice: "手机自带语音", scSaved: "已保存在此设备上。", scResultClips: "从现在起课程将使用录制的音频，因为手机语音没有声音。", scResultAuto: "太好了！课程将使用手机语音，必要时使用录制的音频。", scResultNone: "没有声音。请检查音量、静音模式和蓝牙，然后再试一次。",
+    charts: "文字表", chartsBody: "点按字符即可听发音", chartsHint: "点按字符听发音。行和列展示了这些读音如何组合。", dialogues: "对话", dialoguesBody: "可阅读、可收听的简短对话", showTranslation: "显示英文", hideTranslation: "隐藏英文", quickCheck: "快速检测",
     practiceTitle: "练习与活动", flashcards: "单词卡", flashcardsBody: "个单词已解锁", speed: "极速挑战", speedBody: "45 秒，你能配对多少个词？", exams: "单元测验", examLocked: "完成本单元所有课程后解锁",
     examBest: "最佳", examTake: "参加测验", examRetake: "重考", forFun: "纯属娱乐，没有 XP。", boostTitle: "周末加成已开启！", boostBody: "周六和周日完成课程可获得 1.5 倍 XP。",
     questsTitle: "每日任务", questsNote: "任务只是为了好玩，不会改变你的 XP。", quests: { lesson: "完成一节课", xp: "赚取 30 XP", cards: "复习 5 张单词卡", speed: "玩一次极速挑战" },

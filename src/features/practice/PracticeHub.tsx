@@ -9,6 +9,7 @@ import { dayKey, xpMultiplier } from "@/features/gamification/rules";
 import type { ExamBest } from "@/features/progress/server";
 import { ForwardArrow } from "@/components/Arrows";
 import { unitTitle } from "@/content/titles";
+import { CHART_COURSES, DIALOGUE_COURSES } from "@/content/modules";
 import DailyQuests from "./DailyQuests";
 import { EXAMS_KEY, emptyExams, examBestFromLocal, examsSchema } from "./schemas";
 import { useLocalStore } from "./store";
@@ -37,6 +38,10 @@ export default function PracticeHub({ locale, course, completed, dailyXp, server
           <p className="font-display text-2xl font-extrabold">{t.flashcards}</p><p className="font-semibold opacity-75">{words} {t.flashcardsBody}</p></Link></motion.div>
         <motion.div whileHover={hover}><Link href={`${base}/speed`} className={tile}><span aria-hidden className="text-4xl">⚡</span>
           <p className="font-display text-2xl font-extrabold">{t.speed}</p><p className="font-semibold opacity-75">{t.speedBody}</p></Link></motion.div>
+        {CHART_COURSES.has(course.id) && <motion.div whileHover={hover}><Link href={`${base}/charts`} className={tile}><span aria-hidden className="text-4xl">🔤</span>
+          <p className="font-display text-2xl font-extrabold">{t.charts}</p><p className="font-semibold opacity-75">{t.chartsBody}</p></Link></motion.div>}
+        {DIALOGUE_COURSES.has(course.id) && <motion.div whileHover={hover}><Link href={`${base}/dialogues`} className={tile}><span aria-hidden className="text-4xl">💬</span>
+          <p className="font-display text-2xl font-extrabold">{t.dialogues}</p><p className="font-semibold opacity-75">{t.dialoguesBody}</p></Link></motion.div>}
       </div>
       <div><h3 className="font-display text-2xl font-extrabold">📝 {t.exams}</h3>
         <ul className="mt-3 grid gap-3">{course.units.map((u) => {
